@@ -1,0 +1,59 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* SECTION PRINCIPALE */
+.jus{
+    width: 100%;
+    min-height: auto;
+    background-color: rgba(201, 202, 214, 0.644);
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Images principales */
+.fresca,
+.citron,
+.orange{
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+/* Vidéos */
+.citronvid,
+.orangevid,
+.vidblender{
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+/* Images et vidéos responsives */
+.resp-img{
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+}
+
+.resp-video{
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+}
+
+/* Petits écrans */
+@media (max-width: 600px){
+
+    .resp-img{
+        max-width: 300px;
+    }
+
+    .resp-video{
+        max-width: 100%;
+    }
+}
+
+
